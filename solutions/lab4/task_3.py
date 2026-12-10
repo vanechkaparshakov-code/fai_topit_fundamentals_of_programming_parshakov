@@ -34,19 +34,19 @@ def moving_average(values, window_size: int):
         if len(window) == window_size:
             yield total / window_size
 
-# raw_lines = ["10.0", "", "12.5", "100.0", "11.5", "13.0", "9.5"]
-# numbers = read_measurements(raw_lines)
-# filter_numbers = filter_range(numbers, 9.9, 90.0)
-# moving_average_numbers = moving_average(filter_numbers, 2)
+raw_lines = ["10.0", "", "12.5", "100.0", "11.5", "13.0", "9.5"]
+numbers = read_measurements(raw_lines)
+filter_numbers = filter_range(numbers, 9.9, 90.0)
+moving_average_numbers = moving_average(filter_numbers, 2)
+print(next(moving_average_numbers))
+print(next(moving_average_numbers))
+list_numbers = list(moving_average_numbers)
+print(list_numbers)
 # print(next(moving_average_numbers))
-# print(next(moving_average_numbers))
-# list_numbers = list(moving_average_numbers)
-# print(list_numbers)
-# # print(next(moving_average_numbers))
-# numbers_2 = read_measurements(raw_lines)
-# filter_numbers_2 = filter_range(numbers_2, 9.9, 90.0)
-# moving_average_numbers_2 = moving_average(filter_numbers_2, 2)
-# print(next(moving_average_numbers_2))
+numbers_2 = read_measurements(raw_lines)
+filter_numbers_2 = filter_range(numbers_2, 9.9, 90.0)
+moving_average_numbers_2 = moving_average(filter_numbers_2, 2)
+print(next(moving_average_numbers_2))
 
 
 
@@ -75,23 +75,23 @@ def batch(iterable, size):
     if len(current_group) != 0:
         yield current_group
 
-# raw_lines = ["10.0", "", "12.5", "100.0", "11.5", "13.0", "9.5", '11.2', '33.0']
-# numbers = read_measurements(raw_lines)
-# filter_numbers = filter_range(numbers, 9.9, 90.0)
-# moving_average_numbers = moving_average(filter_numbers, 2)
-# skipped_numbers = drop(2, moving_average_numbers)
-# need_numbers = take(3, skipped_numbers)
-# batches = batch(need_numbers, 2)
-# print(*list(batches))
+raw_lines = ["10.0", "", "12.5", "100.0", "11.5", "13.0", "9.5", '11.2', '33.0']
+numbers = read_measurements(raw_lines)
+filter_numbers = filter_range(numbers, 9.9, 90.0)
+moving_average_numbers = moving_average(filter_numbers, 2)
+skipped_numbers = drop(2, moving_average_numbers)
+need_numbers = take(3, skipped_numbers)
+batches = batch(need_numbers, 2)
+print(*list(batches))
 
 
 
 
-# strs = ['efsdfs', 'sfrf', '']
-# even_square = [x**2 for x in range(1,21)]
-# strings = {len(s) for s in strs if len(s) > 0}
-# squares_dict = {x: x**2 for x in range(1,11)}
-# sum_squares = sum(x**2 for x in range(1,10000))
+strs = ['efsdfs', 'sfrf', '']
+even_square = [x**2 for x in range(1,21)]
+strings = {len(s) for s in strs if len(s) > 0}
+squares_dict = {x: x**2 for x in range(1,11)}
+sum_squares = sum(x**2 for x in range(1,10000))
 
 
 
